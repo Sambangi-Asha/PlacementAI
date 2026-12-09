@@ -1,0 +1,65 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node.js
+node_modules/
+dist/
+.vite/
+
+# Local databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite*
+
+# Local uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Generated test reports
+orchestrator_test_result.json
+*_test_result.json
+*_test_results.json
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE settings
+.vscode/
+.idea/*_accuracy_test_result.html
+*_accuracy_test_result.md
+src_backup_before_optimization/
+backend/uploads/
+*.pem
+*.key
+*.p12
+*.pfx
+*_accuracy_test_result.html
+backend/coding_accuracy_test_result.html
+backend/resume_accuracy_test_result.html
